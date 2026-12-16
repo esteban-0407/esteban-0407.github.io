@@ -1,1 +1,15 @@
 
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "io.github.esteban_0407.twa",
+      "sha256_cert_fingerprints": [
+        "2C:79:A8:B3:0F:59:BE:5B:67:B9:84:7C:5A:1E:3C:80:F0:D7:28:9E:4E:99:F4:31:52:F4:D3:CC:17:B3:D0:9B"
+      ]
+    }
+  }
+]
