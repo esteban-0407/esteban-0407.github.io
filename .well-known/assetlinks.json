@@ -1,11 +1,11 @@
-[{
-  "relation": ["delegate_permission/common.handle_all_urls"],
-  "target": {
-    "namespace": "android_app",
-    "package_name": "io.github.esteban_0407.twa",
-    "sha256_cert_fingerprints": [
-      "63:6A:C4:80:27:06:40:D1:49:68:97:27:50:BE:C8:B7:26:EF:AE:1E:C1:C2:89:82:95:5C:6D:98:E7:C5:10:99",
-      "14:24:2B:3F:CF:D5:87:1E:A6:5A:7D:32:A4:EF:EC:5E:AB:05:35:18:D6:B3:3F:F2:AB:6D:8A:28:5D:A7:F4:BE"
-    ]
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "io.github.esteban_0407.twa",
+      "sha256_cert_fingerprints":
+        ["96:93:96:60:58:AC:DB:2A:29:FC:A1:10:11:D7:74:96:EF:65:61:95:D3:21:7A:42:F1:0E:A8:45:93:1C:43:88"]
+    }
   }
-}]
+]
